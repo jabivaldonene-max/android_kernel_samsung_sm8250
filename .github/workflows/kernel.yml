@@ -1,6 +1,9 @@
 name: Build S20 FE r8q KernelSU
 
 'on':
+  push:
+    branches:
+      - lineage-23.2
   workflow_dispatch:
 
 permissions:
