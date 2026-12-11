@@ -1,7 +1,7 @@
 
 name: Build S20 FE r8q KernelSU
 
-on:
+'on':
   workflow_dispatch:
 
 permissions:
