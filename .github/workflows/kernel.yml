@@ -1,5 +1,4 @@
 
-
 name: Build S20 FE r8q KernelSU
 
 on:
@@ -65,5 +64,4 @@ jobs:
             out/arch/arm64/boot/dts/**/*.dtb
           if-no-files-found: error
           retention-days: 7
-
-      
+          
